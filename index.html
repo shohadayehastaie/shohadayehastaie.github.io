@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>مدرسه شهدای هسته‌ای دیواندره</title>
+<style>
+  :root {
+    --bg: #f2ede1;
+    --ink: #201c14;
+    --accent: #2c5f4f;
+    --accent-soft: #4c8a74;
+    --gold: #b8860b;
+    --card: #faf7ee;
+    --line: #ddd3bc;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #15170f;
+      --ink: #e9e4d4;
+      --accent: #6fd0ac;
+      --accent-soft: #4c8a74;
+      --gold: #e0ad2f;
+      --card: #1d2016;
+      --line: #333828;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #15170f;
+    --ink: #e9e4d4;
+    --accent: #6fd0ac;
+    --accent-soft: #4c8a74;
+    --gold: #e0ad2f;
+    --card: #1d2016;
+    --line: #333828;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-padding-top: env(safe-area-inset-top, 0px); }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "Vazirmatn", Tahoma, sans-serif;
+    padding-top: env(safe-area-inset-top, 0px);
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+    line-height: 1.9;
+  }
+  header {
+    padding: 3.5rem 1.5rem 2.5rem;
+    text-align: center;
+    border-bottom: 1px solid var(--line);
+  }
+  header h1 {
+    font-size: clamp(1.4rem, 4vw, 2rem);
+    margin: 0 0 0.6rem;
+    color: var(--accent);
+  }
+  header p { margin: 0; color: var(--accent-soft); }
+
+  main { max-width: 700px; margin: 0 auto; padding: 2.5rem 1.5rem 3rem; }
+
+  section { margin-bottom: 2.2rem; }
+  section h2 {
+    font-size: 1.15rem;
+    color: var(--gold);
+    margin: 0 0 0.8rem;
+    border-bottom: 2px solid var(--line);
+    padding-bottom: 0.4rem;
+  }
+
+  .info-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 0.6rem;
+  }
+  @media (min-width: 480px) {
+    .info-grid { grid-template-columns: 1fr 1fr; }
+  }
+  .info-item {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 0.9rem 1.1rem;
+  }
+  .info-item .label { font-size: 0.8rem; color: var(--accent-soft); display: block; margin-bottom: 0.2rem; }
+  .info-item .value { font-size: 0.98rem; }
+
+  p.prose { margin: 0 0 1rem; text-align: justify; }
+
+  footer {
+    text-align: center;
+    padding: 2rem;
+    color: var(--accent-soft);
+    font-size: 0.85rem;
+    border-top: 1px solid var(--line);
+  }
+
+  .theme-toggle {
+    position: fixed;
+    top: calc(env(safe-area-inset-top, 0px) + 1rem);
+    left: 1rem;
+    background: var(--accent);
+    color: var(--card);
+    border: none;
+    border-radius: 999px;
+    padding: 0.5rem 1rem;
+    font-family: inherit;
+    font-size: 0.85rem;
+    cursor: pointer;
+    z-index: 10;
+  }
+</style>
+</head>
+<body>
+
+<button class="theme-toggle" id="theme-toggle" type="button">تغییر تم</button>
+
+<header>
+  <h1>دبیرستان هیئت‌امنایی شهدای هسته‌ای دیواندره</h1>
+  <p>آموزشگاه دولتی و هیئت‌امنایی، متوسطه دوره اول (پسرانه) — استان کردستان</p>
+</header>
+
+<main>
+  <section>
+    <h2>مشخصات کلی مدرسه</h2>
+    <div class="info-grid">
+      <div class="info-item"><span class="label">نوع مدرسه</span><span class="value">دولتی - هیئت‌امنایی</span></div>
+      <div class="info-item"><span class="label">جنسیت و مقطع</span><span class="value">پسرانه - متوسطه دوره اول</span></div>
+      <div class="info-item"><span class="label">مساحت بنای آموزشی</span><span class="value">۴۴۵ متر مربع</span></div>
+      <div class="info-item"><span class="label">مساحت حیاط</span><span class="value">۳۰۳ متر مربع</span></div>
+      <div class="info-item"><span class="label">ظرفیت پذیرش</span><span class="value">حدود ۳۰۰ دانش‌آموز در سال</span></div>
+      <div class="info-item"><span class="label">سال تاسیس</span><span class="value">۱۳۶۵</span></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>آدرس و تماس</h2>
+    <div class="info-grid">
+      <div class="info-item"><span class="label">نشانی</span><span class="value">دیواندره، پشت اداره جنگلداری</span></div>
+      <div class="info-item"><span class="label">آدرس ثبتی دوم</span><span class="value">خیابان ۱۶ متری، جنب تالار فردوسی</span></div>
+      <div class="info-item"><span class="label">تلفن</span><span class="value">۰۸۷-۳۸۷۲۲۸۷۵</span></div>
+      <div class="info-item"><span class="label">تلفن دوم</span><span class="value">۳۸۷۲۱۴۵۴</span></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>ساختار و نظارت</h2>
+    <p class="prose">این مدرسه با مشارکت و تلاش آموزش و پرورش در سال ۱۳۶۵ تاسیس شده و زیر نظر مدیریت آموزش و پرورش شهرستان دیواندره (استان کردستان) اداره می‌شود. به دلیل هیئت‌امنایی بودن، تصمیم‌گیری‌های آموزشی و فوق‌برنامه با مشارکت شورای اولیا و مربیان و خیرین مدرسه صورت می‌گیرد.</p>
+  </section>
+
+  <section>
+    <h2>امکانات و ویژگی‌های آموزشی</h2>
+    <p class="prose">کلاس‌ها مجهز به صندلی‌های تک‌نفره برای دانش‌آموزان هستند. مدرسه دارای حیاطی با کف‌سازی مناسب برای فعالیت‌های ورزشی است. برای ارزیابی سطح علمی دانش‌آموزان، علاوه بر امتحانات رسمی، سابقه همکاری در برگزاری آزمون‌های هماهنگ کشوری نیز وجود دارد. برخی از دانش‌آموزان این مدرسه در آزمون ورودی مدارس استعدادهای درخشان پذیرفته شده‌اند.</p>
+  </section>
+
+  <section>
+    <h2>مدیریت مدرسه</h2>
+    <p class="prose">مدیر دبیرستان: جناب آقای کمال سلیمی</p>
+  </section>
+
+  <section>
+    <h2>معاونین</h2>
+    <p class="prose">جناب آقای زارعی، جناب آقای حیدری، جناب آقای عابدی‌زاده</p>
+  </section>
+
+  <section>
+    <h2>دبیران</h2>
+    <p class="prose">جناب آقای پیری، جناب آقای شکری، جناب آقای زادپور، جناب آقای عزیزی، جناب آقای علیزاده، جناب آقای کریمی، جناب آقای یاراحمدی، جناب آقای قادریان، جناب آقای اعظمی، جناب آقای علوی، جناب آقای افضلی، جناب آقای زارعی، جناب آقای سلیمانی، جناب آقای فتحی</p>
+  </section>
+
+  <section>
+    <h2>اطلاعات سازنده</h2>
+    <div class="info-grid">
+      <div class="info-item"><span class="label">نام</span><span class="value">آتیلا</span></div>
+      <div class="info-item"><span class="label">نام خانوادگی</span><span class="value">حسینی</span></div>
+    </div>
+  </section>
+</main>
+
+<footer>مدرسه شهدای هسته‌ای دیواندره — استان کردستان<br><span style="font-size: 1.15rem; font-weight: 700; color: var(--accent);">باتشکر، آتیلا حسینی</span></footer>
+
+<script>
+  const themeBtn = document.getElementById('theme-toggle');
+  themeBtn.addEventListener('click', () => {
+    const current = document.documentElement.getAttribute('data-theme');
+    document.documentElement.setAttribute('data-theme', current === 'dark' ? 'light' : 'dark');
+  });
+</script>
+
+</body>
+</html>
